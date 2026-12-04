@@ -15,6 +15,6 @@ python examples/demo.py
 python -m model_provenance_api
 ```
 
-Open http://127.0.0.1:8000/docs for the API interface. The demonstration uses FastAPI TestClient without a running server. The in-memory API has no authentication, durable storage, signature issuance or cryptographic verification. It accepts caller assertions, not proof of model identity or permission to deploy. Keep it local; never expose it to untrusted clients. AI agents: read AGENTS.md.
+Open http://127.0.0.1:8000/docs for the API interface. The demonstration uses FastAPI TestClient without a running server. The in-memory API has no authentication, durable storage, signature issuance or cryptographic verification. It accepts caller assertions, not proof of model identity or permission to deploy. Keep it local; never expose it to untrusted clients. **AI agent?** Read [AGENTS.md](AGENTS.md).
 
 MIT.
