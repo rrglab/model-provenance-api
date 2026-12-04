@@ -1,3 +1,19 @@
-# Agent instructions
+# Agent entry point — model-provenance-api
 
-Read README.md, install in an isolated environment and run every documented test and example. Report the tested commit and actual results. Use synthetic data only; never include credentials, private data or internal integration configurations. A validation result is not independent proof or permission to execute.
+`model_provenance_api/` provides the in-memory assertion API; `examples/demo.py` uses FastAPI TestClient without a live server. Read [README.md](README.md) for project scope.
+
+## Verify locally
+
+Use Python from a clean checkout. Run only the fixture commands below; report the exact revision, results and any skips.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[test]'
+python -m pytest -q
+python examples/demo.py
+```
+
+## Boundaries
+
+Use synthetic artifact lineage. Records are caller assertions, not proof of model identity or a signature. Do not expose the unauthenticated example as a public service.
